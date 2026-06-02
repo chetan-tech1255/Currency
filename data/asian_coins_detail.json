@@ -1,0 +1,112 @@
+﻿[
+  {
+    "name": "Chinese Round Coin with Square Hole",
+    "period": "1000 BC - 1911 AD",
+    "country": "China",
+    "origin": "China",
+    "material": "Copper, Bronze",
+    "year": "500 BC",
+    "description": "Iconic coin design used for over 2000 years, featuring Chinese characters and square center hole.",
+    "image": "chinese_round.jpg",
+    "significance": "Most long-lasting coin design in history."
+  },
+  {
+    "name": "Japanese Oban",
+    "period": "1601 - 1868",
+    "country": "Japan",
+    "origin": "Tokugawa Japan",
+    "material": "Gold",
+    "year": "1700",
+    "description": "Large oval gold coin used for significant transactions and gifts to nobility.",
+    "image": "japanese_oban.jpg",
+    "significance": "Symbolized wealth and power in Edo period Japan."
+  },
+  {
+    "name": "Indian Karshapana",
+    "period": "500 BC - 200 AD",
+    "country": "India",
+    "origin": "Ancient India",
+    "material": "Silver",
+    "year": "300 BC",
+    "description": "Punch-marked coin featuring various symbols punched into silver discs.",
+    "image": "karshapana.jpg",
+    "significance": "Among the earliest Indian coins."
+  },
+  {
+    "name": "Mughal Gold Mohur",
+    "period": "1526 - 1857",
+    "country": "India",
+    "origin": "Mughal Empire",
+    "material": "Gold",
+    "year": "1700",
+    "description": "Large gold coin minted under Mughal emperors with intricate floral designs.",
+    "image": "mughal_mohur.jpg",
+    "significance": "Standard currency for major transactions."
+  },
+  {
+    "name": "Thai Bullet Coin",
+    "period": "1200 - 1910",
+    "country": "Thailand",
+    "origin": "Thailand",
+    "material": "Silver",
+    "year": "1600",
+    "description": "Unique bullet-shaped silver coin used in Southeast Asia.",
+    "image": "thai_bullet.jpg",
+    "significance": "Distinct design among Asian coins."
+  },
+  {
+    "name": "Korean Gold Coin",
+    "period": "1000 - 1000 BC",
+    "country": "Korea",
+    "origin": "Ancient Korea",
+    "material": "Gold",
+    "year": "900 BC",
+    "description": "Ancient Korean coin showing early East Asian currency practices.",
+    "image": "korean_gold.jpg",
+    "significance": "Evidence of advanced Korean economy."
+  },
+  {
+    "name": "Vietnamese Oil Coin",
+    "period": "1600 - 1800",
+    "country": "Vietnam",
+    "origin": "Vietnam",
+    "material": "Brass",
+    "year": "1700",
+    "description": "Brass coin from the Tay Son Dynasty featuring traditional Vietnamese symbols.",
+    "image": "vietnamese_brass.jpg",
+    "significance": "Symbol of Vietnamese independence."
+  },
+  {
+    "name": "Malaysian Tin Coin",
+    "period": "1800 - 1900",
+    "country": "Malaysia",
+    "origin": "Malaya",
+    "material": "Tin",
+    "year": "1850",
+    "description": "Colonial-era tin coin from the Malay States.",
+    "image": "malayan_tin.jpg",
+    "significance": "Represents Malaysia's tin trade era."
+  },
+  {
+    "name": "Indonesian Rupiah Ancient",
+    "period": "1600 - 1800",
+    "country": "Indonesia",
+    "origin": "Dutch East Indies",
+    "material": "Silver",
+    "year": "1700",
+    "description": "Colonial silver coin from the Dutch East Indies.",
+    "image": "indo_rupiah.jpg",
+    "significance": "Heritage of Indonesian monetary history."
+  },
+  {
+    "name": "Bhutanese Sertum",
+    "period": "1600 - 1700",
+    "country": "Bhutan",
+    "origin": "Bhutan",
+    "material": "Silver",
+    "year": "1650",
+    "description": "Rare silver coin from medieval Bhutan.",
+    "image": "bhutanese_sertum.jpg",
+    "significance": "Scarce example of Himalayan coinage."
+  }
+]

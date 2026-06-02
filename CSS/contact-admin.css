@@ -1,0 +1,250 @@
+@import url('./responsive-global.css');
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(180deg, #140f0a 0%, #21160f 100%);
+    color: #f6f1e7;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+.contact-admin-page {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 32px 20px 48px;
+}
+
+.admin-hero {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 22px 24px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.05);
+    box-shadow: 0 24px 50px rgba(0, 0, 0, 0.24);
+    backdrop-filter: blur(14px);
+}
+
+.eyebrow {
+    margin: 0 0 8px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #f0cc73;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.admin-hero h1 {
+    margin: 0 0 8px;
+    font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.sub {
+    margin: 0;
+    color: rgba(246, 241, 231, 0.76);
+    max-width: 720px;
+}
+
+.sender-line {
+    margin: 10px 0 0;
+    color: rgba(246, 241, 231, 0.9);
+    font-size: 0.95rem;
+}
+
+.sender-line strong {
+    color: #ffe8a6;
+}
+
+.admin-links {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 14px;
+    margin: 18px 0;
+}
+
+.summary-card {
+    padding: 16px 18px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+}
+
+.summary-card span {
+    display: block;
+    color: rgba(246, 241, 231, 0.74);
+    margin-bottom: 8px;
+}
+
+.summary-card strong {
+    font-size: 2rem;
+    color: #fff0b7;
+}
+
+.inbox-alert {
+    margin-bottom: 18px;
+    border-radius: 14px;
+}
+
+.messages-grid {
+    display: grid;
+    gap: 18px;
+}
+
+.message-card,
+.empty-state {
+    padding: 20px;
+    border-radius: 22px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    color: #f6f1e7;
+    box-shadow: 0 18px 42px rgba(0, 0, 0, 0.22);
+}
+
+.message-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 14px;
+}
+
+.message-top h2 {
+    margin: 0 0 6px;
+    font-size: 1.25rem;
+}
+
+.meta-line,
+.message-meta {
+    color: rgba(246, 241, 231, 0.74);
+    font-size: 0.95rem;
+}
+
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.status-new { background: rgba(255, 193, 7, 0.2); color: #ffd86d; }
+.status-read { background: rgba(13, 202, 240, 0.18); color: #7de4ff; }
+.status-replied { background: rgba(25, 135, 84, 0.22); color: #86f0b4; }
+.status-closed { background: rgba(220, 53, 69, 0.2); color: #ff9aa7; }
+
+.message-body {
+    padding: 16px;
+    border-radius: 16px;
+    background: rgba(0, 0, 0, 0.15);
+    line-height: 1.65;
+    white-space: normal;
+}
+
+.reply-box {
+    margin-top: 14px;
+    padding: 14px 16px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.reply-label {
+    margin: 0 0 8px;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #f0cc73;
+    font-weight: 700;
+}
+
+.message-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 14px 0;
+}
+
+.update-form {
+    display: grid;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.update-form label {
+    display: grid;
+    gap: 8px;
+    font-weight: 600;
+    color: #f6f1e7;
+}
+
+.update-form .check-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    color: rgba(246, 241, 231, 0.9);
+}
+
+.update-form .check-row input {
+    width: 16px;
+    height: 16px;
+}
+
+.update-form .form-control,
+.update-form .form-select {
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(13, 13, 16, 0.72);
+    color: #fff;
+}
+
+.update-form .form-control:focus,
+.update-form .form-select:focus {
+    border-color: rgba(212, 175, 55, 0.75);
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.18);
+}
+
+.update-form .btn-primary {
+    width: fit-content;
+    border: none;
+    background: linear-gradient(135deg, #fff0b7, #d4af37);
+    color: #241b0d;
+    font-weight: 800;
+    border-radius: 999px;
+    padding: 10px 18px;
+}
+
+.update-form .btn-primary:hover {
+    transform: translateY(-1px);
+}
+
+.empty-state h2 {
+    margin: 0 0 8px;
+}
+
+@media (max-width: 768px) {
+    .admin-hero {
+        flex-direction: column;
+    }
+
+    .admin-links {
+        justify-content: flex-start;
+    }
+
+    .message-top {
+        flex-direction: column;
+    }
+}

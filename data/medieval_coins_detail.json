@@ -1,0 +1,112 @@
+﻿[
+  {
+    "name": "Sicilian Tari",
+    "period": "1140 - 1400s",
+    "country": "Sicily",
+    "origin": "Kingdom of Sicily",
+    "material": "Gold",
+    "year": "1250",
+    "description": "Gold coins from Mediterranean trade center.",
+    "image": "sicilian_tari.jpg",
+    "significance": "Dominated medieval Mediterranean commerce."
+  },
+  {
+    "name": "Venetian Ducat",
+    "period": "1284 - 1500s",
+    "country": "Venice",
+    "origin": "Republic of Venice",
+    "material": "Gold",
+    "year": "1400",
+    "description": "Gold coins from the maritime republic.",
+    "image": "venetian_ducat.jpg",
+    "significance": "Currency of medieval international trade."
+  },
+  {
+    "name": "Florentine Florin",
+    "period": "1252 - 1700s",
+    "country": "Florence",
+    "origin": "Republic of Florence",
+    "material": "Gold",
+    "year": "1350",
+    "description": "Gold coins that defined European commerce.",
+    "image": "florentine_florin.jpg",
+    "significance": "Standard for medieval European trade."
+  },
+  {
+    "name": "English Gold Noble",
+    "period": "1344 - 1470",
+    "country": "England",
+    "origin": "Kingdom of England",
+    "material": "Gold",
+    "year": "1380",
+    "description": "Gold coin under King Edward III.",
+    "image": "english_noble.jpg",
+    "significance": "Symbol of English power and wealth."
+  },
+  {
+    "name": "French Louis d'Or",
+    "period": "1640 - 1793",
+    "country": "France",
+    "origin": "Kingdom of France",
+    "material": "Gold",
+    "year": "1700",
+    "description": "Royal gold coin of French monarchy.",
+    "image": "french_louis_medieval.jpg",
+    "significance": "Currency of the Sun King's realm."
+  },
+  {
+    "name": "Holy Roman Silver Groschen",
+    "period": "1300 - 1600",
+    "country": "Holy Roman Empire",
+    "origin": "Germanic States",
+    "material": "Silver",
+    "year": "1450",
+    "description": "Silver coins used across Germanic lands.",
+    "image": "groschen.jpg",
+    "significance": "Currency of Central European medieval commerce."
+  },
+  {
+    "name": "Polish Gold Ducat",
+    "period": "1500 - 1800",
+    "country": "Poland",
+    "origin": "Kingdom of Poland",
+    "material": "Gold",
+    "year": "1650",
+    "description": "Gold coins from Polish-Lithuanian Commonwealth.",
+    "image": "polish_ducat.jpg",
+    "significance": "Symbol of Polish royal power."
+  },
+  {
+    "name": "Portuguese Cross Coin",
+    "period": "1300 - 1500",
+    "country": "Portugal",
+    "origin": "Kingdom of Portugal",
+    "material": "Gold",
+    "year": "1400",
+    "description": "Gold coins with religious crosses.",
+    "image": "portuguese_cross.jpg",
+    "significance": "Used in Portuguese maritime exploration."
+  },
+  {
+    "name": "Byzantine Gold Nomisma",
+    "period": "1200 - 1453",
+    "country": "Byzantine Empire",
+    "origin": "Constantinople",
+    "material": "Gold",
+    "year": "1350",
+    "description": "Gold coins from late Byzantine era.",
+    "image": "byzantine_nomisma.jpg",
+    "significance": "Last coins of ancient empire."
+  },
+  {
+    "name": "Crusader Gold Coin",
+    "period": "1100 - 1200",
+    "country": "Crusader States",
+    "origin": "Levant",
+    "material": "Gold",
+    "year": "1150",
+    "description": "Coins minted by Crusaders in the Holy Land.",
+    "image": "crusader_gold.jpg",
+    "significance": "Evidence of medieval cultural exchange."
+  }
+]

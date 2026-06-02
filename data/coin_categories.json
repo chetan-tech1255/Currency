@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Ancient Coins",
+    "description": "Earliest forms of currency from ancient civilizations around the world.",
+    "icon": "🏛️"
+  },
+  {
+    "title": "Asian Coins",
+    "description": "Rich collection of coins from China, Japan, India, and Southeast Asia.",
+    "icon": "🏯"
+  },
+  {
+    "title": "European Coins",
+    "description": "Medieval and modern coins from across European kingdoms and republics.",
+    "icon": "🏰"
+  },
+  {
+    "title": "Islamic Coins",
+    "description": "Historical coins from Islamic empires and dynasties.",
+    "icon": "🕌"
+  },
+  {
+    "title": "American Coins",
+    "description": "Colonial, federal, and modern coins from North and South America.",
+    "icon": "🦅"
+  },
+  {
+    "title": "African Coins",
+    "description": "Coins from various African kingdoms and modern nations.",
+    "icon": "🦁"
+  }
+]

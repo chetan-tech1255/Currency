@@ -1,0 +1,112 @@
+﻿[
+  {
+    "name": "Chen Yuan Dynasty Gold",
+    "period": "1368 - 1644",
+    "country": "China",
+    "origin": "Ming China",
+    "material": "Gold",
+    "year": "1500",
+    "description": "Gold ingot/sycee from the Ming Dynasty.",
+    "image": "ming_gold.jpg",
+    "significance": "Symbol of Chinese imperial power."
+  },
+  {
+    "name": "Qing Dynasty Silver Sycee",
+    "period": "1644 - 1912",
+    "country": "China",
+    "origin": "Qing China",
+    "material": "Silver",
+    "year": "1800",
+    "description": "Shoe-shaped silver ingot from Qing Dynasty.",
+    "image": "qing_sycee.jpg",
+    "significance": "Most valued form of Chinese currency."
+  },
+  {
+    "name": "Chinese Charm Coin",
+    "period": "1000 BC - 1000 AD",
+    "country": "China",
+    "origin": "China",
+    "material": "Bronze",
+    "year": "500 BC",
+    "description": "Bronze charm or 'cash' coin with square hole.",
+    "image": "bronze_charm.jpg",
+    "significance": "Early form of standardized currency."
+  },
+  {
+    "name": "Yuan Dynasty Banknote Coin",
+    "period": "1271 - 1368",
+    "country": "China",
+    "origin": "Yuan China",
+    "material": "Silver",
+    "year": "1300",
+    "description": "Silver coin representing Yuan Dynasty's monetary system.",
+    "image": "yuan_silver.jpg",
+    "significance": "Transitional currency in Chinese history."
+  },
+  {
+    "name": "Republican Gold Yuan",
+    "period": "1912 - 1949",
+    "country": "China",
+    "origin": "Chinese Republic",
+    "material": "Gold",
+    "year": "1920",
+    "description": "Gold coin from the Republic of China era.",
+    "image": "republic_gold.jpg",
+    "significance": "Symbol of modern Chinese nationalism."
+  },
+  {
+    "name": "Imperial Dragon Dollar",
+    "period": "1889 - 1911",
+    "country": "China",
+    "origin": "Qing China",
+    "material": "Silver",
+    "year": "1900",
+    "description": "Silver dollar featuring the Imperial Dragon.",
+    "image": "dragon_dollar.jpg",
+    "significance": "Last silver coins of Qing Dynasty."
+  },
+  {
+    "name": "Chinese Zodiac Gold Coin",
+    "period": "1980 - Present",
+    "country": "China",
+    "origin": "People's Republic",
+    "material": "Gold",
+    "year": "2000",
+    "description": "Modern zodiac-themed gold coins.",
+    "image": "zodiac_gold.jpg",
+    "significance": "Contemporary Chinese numismatic achievement."
+  },
+  {
+    "name": "Shanghai Mint Silver",
+    "period": "1890 - 1920",
+    "country": "China",
+    "origin": "Shanghai",
+    "material": "Silver",
+    "year": "1905",
+    "description": "Silver coin minted at Shanghai mint.",
+    "image": "shanghai_silver.jpg",
+    "significance": "Product of China's opening to modernity."
+  },
+  {
+    "name": "Hongkong Colonial Dollar",
+    "period": "1863 - 1935",
+    "country": "Hong Kong",
+    "origin": "British Hong Kong",
+    "material": "Silver",
+    "year": "1900",
+    "description": "Silver dollar from colonial Hong Kong.",
+    "image": "hongkong_dollar.jpg",
+    "significance": "Colonial trading coin of Asia."
+  },
+  {
+    "name": "Taiwan Dollar",
+    "period": "1949 - Present",
+    "country": "Taiwan",
+    "origin": "Chinese Republic Taiwan",
+    "material": "Various",
+    "year": "1960",
+    "description": "Modern Taiwan currency.",
+    "image": "taiwan_dollar.jpg",
+    "significance": "Currency of Taiwan's economic success."
+  }
+]

@@ -1,0 +1,6 @@
+@import url('./responsive-global.css');
+/* about page specific rules */
+.about-section {
+    padding: 40px 0;
+}
+

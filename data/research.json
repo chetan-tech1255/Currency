@@ -1,0 +1,62 @@
+[
+    {
+        "title": "Western Kshatrapas Coinage",
+        "description": "Study of denomination evolution, motifs, and mint signatures in 1st-4th century western India.",
+        "details": "Research compares obverse portraits, reverse symbols, and legend scripts to map ruler chronology and regional mint identity. Key insight: gradual iconographic standardization improved coin trust across trade corridors."
+    },
+    {
+        "title": "Maratha Era Currency Systems",
+        "description": "Analysis of regional rupee standards and political authority reflected in coin legends.",
+        "details": "The project examines how Maratha mints balanced local circulation needs with Mughal-influenced monetary language. Findings show that overstrikes and legend edits were practical tools for fast political transition."
+    },
+    {
+        "title": "Gupta Gold Coin Iconography",
+        "description": "Investigation of royal imagery, religious symbolism, and title usage in Gupta dinars.",
+        "details": "This study links coin art styles with imperial messaging. Archer, horseman, and goddess motifs are interpreted as deliberate visual propaganda tied to sovereignty, military success, and ritual legitimacy."
+    },
+    {
+        "title": "Delhi Sultanate Silver Currency",
+        "description": "Metrological and script study of tankas and jitals from major Sultanate mints.",
+        "details": "By comparing calligraphy, weight standards, and metal fineness across reigns, the research traces periods of economic consolidation versus stress. Distinct mint signatures help attribute uncertain specimens."
+    },
+    {
+        "title": "Mughal Mint Network Mapping",
+        "description": "Geographic mapping of Mughal mint marks and circulation patterns using catalog datasets.",
+        "details": "Dataset-driven mapping reveals high-density mint clusters along administrative and trade centers. Akbar-to-Aurangzeb transitions highlight how mint expansion followed governance strategy and revenue flow."
+    },
+    {
+        "title": "Indo-Greek Bilingual Legends",
+        "description": "Study of Greek-Kharosthi bilingual legends as markers of cultural and commercial integration.",
+        "details": "Legend pairing is analyzed to understand audience targeting. The project shows that bilingual inscriptions were not decorative; they increased transaction confidence across multilingual frontier markets."
+    },
+    {
+        "title": "Silk Road Coin Circulation",
+        "description": "Cross-region comparison of Indian, Persian, and Central Asian coin finds from trade routes.",
+        "details": "Hoard composition analysis indicates mixed circulation zones where bullion value often outweighed nominal authority. Coin wear profiles suggest repeated long-distance movement before deposition."
+    },
+    {
+        "title": "Medieval Temple Token Economy",
+        "description": "Documentation of ritual and donation-linked token systems in medieval Indian temple complexes.",
+        "details": "The research distinguishes state-issued currency from institution-bound tokens by metal type, motif repetition, and contextual finds. It proposes a functional framework for classifying ambiguous pieces."
+    },
+    {
+        "title": "Colonial Transition to Machine Minting",
+        "description": "Comparative study of hand-struck to machine-struck transition in late 18th-19th century coinage.",
+        "details": "Design uniformity, rim regularity, and die alignment are used as transition indicators. Results show that machine minting significantly reduced clipping vulnerabilities and improved monetary standardization."
+    },
+    {
+        "title": "Counterfeit Detection in Antique Coins",
+        "description": "Methodology for identifying modern replicas through style anomalies and metallurgical clues.",
+        "details": "The framework combines visual diagnostics (letter spacing, relief sharpness, edge seams) with alloy expectation checks. Practical outcome: a beginner-safe checklist for marketplace verification."
+    },
+    {
+        "title": "Numismatic OCR and Legend Recovery",
+        "description": "Pilot experiment on extracting worn coin legends using OCR-assisted image preprocessing.",
+        "details": "Contrast stretching, edge enhancement, and character-level confidence filtering improved partial legend recovery in noisy images. This supports future AI-assisted cataloging workflows in the project."
+    },
+    {
+        "title": "Collector Demand vs Historical Significance",
+        "description": "Evaluation of market popularity against scholarly significance in modern auction records.",
+        "details": "The analysis finds that rarity and narrative provenance strongly influence prices, often more than strict historical weight. The result helps users balance investment interest with research value."
+    }
+]

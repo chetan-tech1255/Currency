@@ -1,0 +1,112 @@
+﻿[
+  {
+    "name": "US Morgan Dollar",
+    "period": "1878 - 1921",
+    "country": "United States",
+    "origin": "United States",
+    "material": "Silver",
+    "year": "1900",
+    "description": "Large silver dollar featuring Lady Liberty and American Eagle.",
+    "image": "morgan_dollar.jpg",
+    "significance": "Most collected US coin."
+  },
+  {
+    "name": "US Double Eagle",
+    "period": "1849 - 1933",
+    "country": "United States",
+    "origin": "United States",
+    "material": "Gold",
+    "year": "1900",
+    "description": "20 dollar gold coin featuring Lady Liberty and American Eagle.",
+    "image": "double_eagle.jpg",
+    "significance": "Largest US gold coin minted for circulation."
+  },
+  {
+    "name": "Latin American 8 Reales",
+    "period": "1500s - 1800s",
+    "country": "Spanish Colonial America",
+    "origin": "Mexico, Peru",
+    "material": "Silver",
+    "year": "1700",
+    "description": "Large silver coins minted in colonial Mexico, Peru.",
+    "image": "eight_reales.jpg",
+    "significance": "Became international trade standard."
+  },
+  {
+    "name": "Canadian Gold Maple Leaf",
+    "period": "1979 - Present",
+    "country": "Canada",
+    "origin": "Canada",
+    "material": "Gold",
+    "year": "2000",
+    "description": "Modern gold coin featuring Canadian maple leaf.",
+    "image": "maple_leaf.jpg",
+    "significance": "Among most traded bullion coins."
+  },
+  {
+    "name": "Mexican Silver Peso",
+    "period": "1821 - Present",
+    "country": "Mexico",
+    "origin": "Mexico",
+    "material": "Silver",
+    "year": "1950",
+    "description": "Historic Mexican currency with national symbols.",
+    "image": "mexican_peso.jpg",
+    "significance": "Important currency in Latin America."
+  },
+  {
+    "name": "Brazilian Real",
+    "period": "1825 - Present",
+    "country": "Brazil",
+    "origin": "Brazil",
+    "material": "Various",
+    "year": "1960",
+    "description": "Historic Brazilian currency reflecting national heritage.",
+    "image": "brazilian_real.jpg",
+    "significance": "Currency of South America's largest economy."
+  },
+  {
+    "name": "Argentinian Peso",
+    "period": "1820 - Present",
+    "country": "Argentina",
+    "origin": "Argentina",
+    "material": "Various",
+    "year": "1950",
+    "description": "Historic Argentine currency with gaucho and national themes.",
+    "image": "argentinian_peso.jpg",
+    "significance": "Reflects Argentine national pride."
+  },
+  {
+    "name": "Chilean Peso",
+    "period": "1817 - Present",
+    "country": "Chile",
+    "origin": "Chile",
+    "material": "Various",
+    "year": "1960",
+    "description": "Historic Chilean currency with Andean symbolism.",
+    "image": "chilean_peso.jpg",
+    "significance": "Currency of the Andes region."
+  },
+  {
+    "name": "Colombian Peso",
+    "period": "1810 - Present",
+    "country": "Colombia",
+    "origin": "Colombia",
+    "material": "Various",
+    "year": "1950",
+    "description": "Historic Colombian currency.",
+    "image": "colombian_peso.jpg",
+    "significance": "Oldest continuously used country name in the Americas."
+  },
+  {
+    "name": "Peruvian Sol",
+    "period": "1825 - Present",
+    "country": "Peru",
+    "origin": "Peru",
+    "material": "Various",
+    "year": "1950",
+    "description": "Historic Peruvian currency with Incan heritage.",
+    "image": "peruvian_sol.jpg",
+    "significance": "Links to ancient Incan civilization."
+  }
+]

@@ -1,0 +1,112 @@
+﻿[
+  {
+    "name": "South African Krugerrand",
+    "period": "1967 - Present",
+    "country": "South Africa",
+    "origin": "South Africa",
+    "material": "Gold",
+    "year": "1980",
+    "description": "Gold bullion coin featuring Paul Kruger.",
+    "image": "krugerrand.jpg",
+    "significance": "First modern recurring bullion coin."
+  },
+  {
+    "name": "Egyptian Pound",
+    "period": "1834 - Present",
+    "country": "Egypt",
+    "origin": "Egypt",
+    "material": "Various",
+    "year": "1960",
+    "description": "Currency featuring pharaohs and modern Egyptian symbols.",
+    "image": "egyptian_pound.jpg",
+    "significance": "Links modern Egypt to ancient heritage."
+  },
+  {
+    "name": "Ethiopian Maria Theresa Thaler",
+    "period": "1780s - Present",
+    "country": "Ethiopia",
+    "origin": "Ethiopia",
+    "material": "Silver",
+    "year": "1850",
+    "description": "Trade coin originally minted in Austria, widely circulated.",
+    "image": "maria_theresa_thaler.jpg",
+    "significance": "Foreign coin becoming local trade standard."
+  },
+  {
+    "name": "Ghanaian Cedi",
+    "period": "1965 - Present",
+    "country": "Ghana",
+    "origin": "Ghana",
+    "material": "Various",
+    "year": "1980",
+    "description": "Currency featuring national symbols and independence.",
+    "image": "ghanaian_cedi.jpg",
+    "significance": "Represents African independence."
+  },
+  {
+    "name": "Moroccan Dirham",
+    "period": "1882 - Present",
+    "country": "Morocco",
+    "origin": "Morocco",
+    "material": "Various",
+    "year": "1950",
+    "description": "Arabic-inscribed coin reflecting Islamic art.",
+    "image": "moroccan_dirham.jpg",
+    "significance": "Connects Islamic traditions with African identity."
+  },
+  {
+    "name": "Kenyan Shilling",
+    "period": "1966 - Present",
+    "country": "Kenya",
+    "origin": "Kenya",
+    "material": "Various",
+    "year": "1980",
+    "description": "Currency depicting Mzee Jomo Kenyatta.",
+    "image": "kenyan_shilling.jpg",
+    "significance": "Symbol of Kenyan national identity."
+  },
+  {
+    "name": "Nigerian Naira",
+    "period": "1973 - Present",
+    "country": "Nigeria",
+    "origin": "Nigeria",
+    "material": "Various",
+    "year": "1985",
+    "description": "Currency of Africa's most populous nation.",
+    "image": "nigerian_naira.jpg",
+    "significance": "Represents West African economic power."
+  },
+  {
+    "name": "South African Rand",
+    "period": "1961 - Present",
+    "country": "South Africa",
+    "origin": "South Africa",
+    "material": "Various",
+    "year": "1980",
+    "description": "Modern South African currency.",
+    "image": "south_african_rand.jpg",
+    "significance": "Currency of post-apartheid South Africa."
+  },
+  {
+    "name": "Tanzanian Shilling",
+    "period": "1966 - Present",
+    "country": "Tanzania",
+    "origin": "Tanzania",
+    "material": "Various",
+    "year": "1980",
+    "description": "Currency of East African nation.",
+    "image": "tanzanian_shilling.jpg",
+    "significance": "Symbol of Tanzanian heritage."
+  },
+  {
+    "name": "Zambian Kwacha",
+    "period": "1968 - Present",
+    "country": "Zambia",
+    "origin": "Zambia",
+    "material": "Various",
+    "year": "1980",
+    "description": "Currency of Southern Africa featuring wildlife.",
+    "image": "zambian_kwacha.jpg",
+    "significance": "Represents African natural heritage."
+  }
+]

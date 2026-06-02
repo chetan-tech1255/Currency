@@ -1,0 +1,140 @@
+/* Global responsive safety net for all pages */
+* , *::before, *::after {
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+img, video, canvas, svg {
+    max-width: 100%;
+    height: auto;
+}
+
+input, select, textarea, button {
+    max-width: 100%;
+}
+
+.table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+table {
+    width: 100%;
+}
+
+.welcome-msg,
+#userName {
+    font-family: 'Segoe UI', system-ui, sans-serif !important;
+}
+
+@media (max-width: 1080px) {
+    .kpi-grid,
+    .stats-grid,
+    .content-grid,
+    .compare-wrap,
+    .ai-grid,
+    .country-coin-grid,
+    .spotlight-inner {
+        grid-template-columns: 1fr !important;
+    }
+
+    .search,
+    .country-search-input,
+    #collection-search {
+        width: 100% !important;
+    }
+}
+
+@media (max-width: 820px) {
+    .header,
+    .topbar {
+        padding-left: 10px !important;
+        padding-right: 10px !important;
+    }
+
+    .header,
+    .topbar,
+    .top-actions,
+    .header .actions,
+    .hero-actions,
+    .spotlight-actions {
+        gap: 8px !important;
+        flex-wrap: wrap;
+    }
+
+    .welcome-msg {
+        max-width: none;
+        overflow: visible;
+        white-space: normal;
+        word-wrap: break-word;
+        display: inline-block !important;
+    }
+
+    .card__content {
+        flex-direction: column !important;
+    }
+
+    .card__image {
+        min-width: 0 !important;
+        width: 100% !important;
+    }
+
+    .section,
+    .card,
+    .spotlight-content,
+    .spotlight-chart,
+    .ai-zone .ai-card,
+    .country-details,
+    .country-sidebar {
+        padding: 14px !important;
+    }
+}
+
+@media (max-width: 576px) {
+    .welcome-msg {
+        display: none !important;
+    }
+
+    .header .cta,
+    .btn,
+    .hero-actions .btn-primary,
+    .hero-actions .btn-secondary,
+    .spotlight-actions .btn-primary,
+    .spotlight-actions .btn-secondary {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 78dvh;
+        padding-top: 92px !important;
+    }
+
+    .hero .hero-inner,
+    .category-explorer-modal .modal-dialog,
+    .category-explorer-modal .modal-content {
+        width: calc(100% - 16px) !important;
+        max-width: calc(100% - 16px) !important;
+        margin-left: 8px !important;
+        margin-right: 8px !important;
+    }
+
+    .country-coin-card {
+        flex-direction: column;
+    }
+
+    .coin-card-image {
+        width: 100% !important;
+        min-width: 100% !important;
+        height: 120px !important;
+    }
+
+    table {
+        min-width: 520px;
+    }
+}

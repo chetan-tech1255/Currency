@@ -1,0 +1,9 @@
+@import url('./responsive-global.css');
+/* research page styling */
+.research-section {
+    padding: 40px 0;
+}
+.article-card {
+    margin-bottom: 20px;
+}
+

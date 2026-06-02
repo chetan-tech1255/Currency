@@ -1,0 +1,156 @@
+[
+  {
+    "name": "Lydian Stater",
+    "period": "c. 650 BC - 600 BC",
+    "country": "Ancient Lydia (Modern Turkey)",
+    "origin": "Ancient Lydia",
+    "material": "Electrum (Gold-Silver Alloy)",
+    "year": "650 BC",
+    "description": "One of the earliest official coins minted by a government under King Alyattes, featuring a lion symbol.",
+    "image": "lydian_stater.jpg",
+    "significance": "Widely regarded as the world's first true coin, marking the shift from barter systems to standardized currency."
+  },
+  {
+    "name": "Athenian Tetradrachm (Owl)",
+    "period": "c. 510 BC - 300 BC",
+    "country": "Ancient Greece",
+    "origin": "Athens",
+    "material": "Silver",
+    "year": "510 BC",
+    "description": "Iconic silver coin featuring the goddess Athena on one side and an owl on the reverse, symbolizing wisdom.",
+    "image": "athenian_tetradrachm.jpg",
+    "significance": "Became the dominant trade currency in the Mediterranean, representing Athens' economic and political power."
+  },
+  {
+    "name": "Alexander the Great Gold Stater",
+    "period": "336 BC - 323 BC",
+    "country": "Macedonian Empire",
+    "origin": "Macedon",
+    "material": "Gold",
+    "year": "336 BC",
+    "description": "Gold coin issued during Alexander’s reign, typically depicting Athena and Nike, symbolizing victory.",
+    "image": "alexander_stater.jpg",
+    "significance": "Spread widely across Alexander's empire, influencing Hellenistic coinage across Asia and Europe."
+  },
+  {
+    "name": "Roman Aureus",
+    "period": "27 BC - 312 AD",
+    "country": "Roman Empire",
+    "origin": "Rome",
+    "material": "Gold",
+    "year": "27 BC",
+    "description": "High-value Roman gold coin featuring portraits of emperors like Augustus, used in major state transactions.",
+    "image": "roman_aureus.jpg",
+    "significance": "Symbolized imperial authority and economic strength, forming the backbone of Roman high-value currency."
+  },
+  {
+    "name": "Byzantine Solidus",
+    "period": "312 AD - 1453 AD",
+    "country": "Byzantine Empire",
+    "origin": "Constantinople",
+    "material": "Gold",
+    "year": "312 AD",
+    "description": "Introduced by Emperor Constantine, this gold coin maintained consistent weight and purity for centuries.",
+    "image": "byzantine_solidus.jpg",
+    "significance": "One of the most stable and trusted currencies in history, widely used in international trade for over 900 years."
+  },
+  {
+    "name": "Roman Denarius",
+    "period": "211 BC - 300 AD",
+    "country": "Roman Republic and Empire",
+    "origin": "Rome",
+    "material": "Silver",
+    "year": "211 BC",
+    "description": "High circulation silver coin that became the standard daily transaction unit across Roman territories.",
+    "image": "roman_denarius.jpg",
+    "significance": "Its long use made it one of the most influential silver coin standards in ancient Europe."
+  },
+  {
+    "name": "Parthian Drachm",
+    "period": "247 BC - 224 AD",
+    "country": "Parthian Empire",
+    "origin": "Ctesiphon",
+    "material": "Silver",
+    "year": "100 BC",
+    "description": "Coin series bearing crowned ruler portraits and Aramaic legends, minted across Iran and Mesopotamia.",
+    "image": "parthian_drachm.jpg",
+    "significance": "Represents the monetary system of Rome's eastern rival and Silk Road intermediary."
+  },
+  {
+    "name": "Sassanian Drachm",
+    "period": "224 AD - 651 AD",
+    "country": "Sassanian Persia",
+    "origin": "Persia",
+    "material": "Silver",
+    "year": "350 AD",
+    "description": "Thin silver coin featuring royal busts and sacred fire altar motifs of Zoroastrian state identity.",
+    "image": "sassanian_drachm.jpg",
+    "significance": "Widely circulated in West and Central Asia and later influenced early Islamic coin designs."
+  },
+  {
+    "name": "Ptolemaic Octodrachm",
+    "period": "305 BC - 30 BC",
+    "country": "Ptolemaic Egypt",
+    "origin": "Alexandria",
+    "material": "Gold",
+    "year": "250 BC",
+    "description": "Large ceremonial and trade coin struck in Hellenistic Egypt with dynastic imagery.",
+    "image": "ptolemaic_octodrachm.jpg",
+    "significance": "Demonstrates Egypt's role as a major gold issuing kingdom in the Mediterranean world."
+  },
+  {
+    "name": "Carthaginian Shekel",
+    "period": "410 BC - 146 BC",
+    "country": "Ancient Carthage",
+    "origin": "North Africa",
+    "material": "Electrum",
+    "year": "300 BC",
+    "description": "Coinage with horse and palm motifs associated with Punic military and maritime economy.",
+    "image": "carthaginian_shekel.jpg",
+    "significance": "Important record of Carthage's trade and military expansion before the Punic Wars."
+  },
+  {
+    "name": "Numidian Bronze Unit",
+    "period": "200 BC - 46 BC",
+    "country": "Numidia",
+    "origin": "Modern Algeria and Tunisia",
+    "material": "Bronze",
+    "year": "150 BC",
+    "description": "Regional coin showing horseman motifs used in local trade and army provisioning.",
+    "image": "numidian_bronze.jpg",
+    "significance": "Captures pre-Roman North African monetary culture and state authority."
+  },
+  {
+    "name": "Kushan Gold Dinar",
+    "period": "1st - 3rd Century AD",
+    "country": "Kushan Empire",
+    "origin": "Bactria and North India",
+    "material": "Gold",
+    "year": "120 AD",
+    "description": "Gold coin with multilingual legends and syncretic deities from South and Central Asian traditions.",
+    "image": "kushan_dinar.jpg",
+    "significance": "Evidence of vibrant Silk Road exchange connecting India, Iran, and the Mediterranean."
+  },
+  {
+    "name": "Gupta Gold Dinar",
+    "period": "320 AD - 550 AD",
+    "country": "Gupta Empire",
+    "origin": "Northern India",
+    "material": "Gold",
+    "year": "380 AD",
+    "description": "Refined gold issue depicting rulers in martial or ritual scenes with Sanskrit inscriptions.",
+    "image": "gupta_dinar.jpg",
+    "significance": "Marks one of the artistic and economic high points of classical Indian coinage."
+  },
+  {
+    "name": "Aksumite Gold Aureus",
+    "period": "270 AD - 600 AD",
+    "country": "Kingdom of Aksum",
+    "origin": "Ethiopia and Eritrea",
+    "material": "Gold",
+    "year": "350 AD",
+    "description": "East African imperial coin with royal portraits, legends, and early Christian symbolism.",
+    "image": "aksumite_aureus.jpg",
+    "significance": "One of the earliest sub-Saharan gold coinages used in Red Sea trade networks."
+  }
+]

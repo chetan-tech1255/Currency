@@ -1,0 +1,112 @@
+﻿[
+  {
+    "name": "Umayyad Dinar",
+    "period": "690 - 750 AD",
+    "country": "Umayyad Caliphate",
+    "origin": "Umayyad Caliphate",
+    "material": "Gold",
+    "year": "700",
+    "description": "First distinctly Islamic coin, phased out Byzantine symbols.",
+    "image": "umayyad_dinar.jpg",
+    "significance": "Marked establishment of Islamic monetary system."
+  },
+  {
+    "name": "Ottoman Gold Lira",
+    "period": "1844 - 1918",
+    "country": "Ottoman Empire",
+    "origin": "Ottoman Empire",
+    "material": "Gold",
+    "year": "1900",
+    "description": "Gold coin featuring Ottoman sultans and Islamic calligraphy.",
+    "image": "ottoman_lira.jpg",
+    "significance": "Primary currency spanning three continents."
+  },
+  {
+    "name": "Fatimid Dinar",
+    "period": "909 - 1171 AD",
+    "country": "Fatimid Caliphate",
+    "origin": "Fatimid Caliphate",
+    "material": "Gold",
+    "year": "1000",
+    "description": "High-purity gold coins minted by Fatimid dynasty.",
+    "image": "fatimid_dinar.jpg",
+    "significance": "Among finest gold coins minted in Islamic world."
+  },
+  {
+    "name": "Abbasid Silver Dirham",
+    "period": "750 - 1258 AD",
+    "country": "Abbasid Caliphate",
+    "origin": "Abbasid Caliphate",
+    "material": "Silver",
+    "year": "900",
+    "description": "Silver coins featuring Abbasid caliphs.",
+    "image": "abbasid_dirham.jpg",
+    "significance": "Standard silver currency across Islamic empires."
+  },
+  {
+    "name": "Safavid Lion and Sun Coin",
+    "period": "1501 - 1736",
+    "country": "Safavid Persia",
+    "origin": "Safavid Persia",
+    "material": "Gold, Silver",
+    "year": "1600",
+    "description": "Distinctive coins featuring lion and sun symbols.",
+    "image": "safavid_lion.jpg",
+    "significance": "National symbol adopted by modern Iran."
+  },
+  {
+    "name": "Moroccan Dirham",
+    "period": "1882 - Present",
+    "country": "Morocco",
+    "origin": "Morocco",
+    "material": "Various",
+    "year": "1950",
+    "description": "Arabic-inscribed coin reflecting Islamic art.",
+    "image": "moroccan_dirham.jpg",
+    "significance": "Connects Islamic traditions with modern Africa."
+  },
+  {
+    "name": "Turkish Lira Ancient",
+    "period": "1600 - 1800",
+    "country": "Turkish Empire",
+    "origin": "Ottoman Empire",
+    "material": "Silver",
+    "year": "1700",
+    "description": "Silver coins from the Ottoman period.",
+    "image": "turkish_lira_old.jpg",
+    "significance": "Symbol of Ottoman economic power."
+  },
+  {
+    "name": "Egyptian Pound",
+    "period": "1834 - Present",
+    "country": "Egypt",
+    "origin": "Egypt",
+    "material": "Various",
+    "year": "1950",
+    "description": "Currency featuring pharaohs and modern Egyptian symbols.",
+    "image": "egyptian_pound.jpg",
+    "significance": "Links modern Egypt to ancient numismatic heritage."
+  },
+  {
+    "name": "Iranian Rial",
+    "period": "1825 - Present",
+    "country": "Iran",
+    "origin": "Iran",
+    "material": "Various",
+    "year": "1950",
+    "description": "Historic Iranian currency with cultural symbols.",
+    "image": "iranian_rial.jpg",
+    "significance": "Reflects Persian monetary traditions."
+  },
+  {
+    "name": "Saudi Riyal",
+    "period": "1932 - Present",
+    "country": "Saudi Arabia",
+    "origin": "Saudi Arabia",
+    "material": "Various",
+    "year": "1980",
+    "description": "Modern Saudi currency with Islamic designs.",
+    "image": "saudi_riyal.jpg",
+    "significance": "Official currency of Saudi Arabia."
+  }
+]

@@ -1,0 +1,112 @@
+﻿[
+  {
+    "name": "British Sovereign",
+    "period": "1489 - Present",
+    "country": "United Kingdom",
+    "origin": "England",
+    "material": "Gold",
+    "year": "1800",
+    "description": "Gold coin featuring British monarchs, one of the most recognized coins.",
+    "image": "british_sovereign.jpg",
+    "significance": "Established standard for gold coins."
+  },
+  {
+    "name": "French Louis d'Or",
+    "period": "1640 - 1793",
+    "country": "France",
+    "origin": "France",
+    "material": "Gold",
+    "year": "1700",
+    "description": "Gold coin minted under French monarchy, featuring the Sun King Louis XIV.",
+    "image": "french_louis.jpg",
+    "significance": "Major currency in European trade."
+  },
+  {
+    "name": "German Thaler",
+    "period": "1519 - 1872",
+    "country": "Germany",
+    "origin": "German States",
+    "material": "Silver",
+    "year": "1700",
+    "description": "Large silver coin from various German principalities.",
+    "image": "german_thaler.jpg",
+    "significance": "Basis for modern dollar."
+  },
+  {
+    "name": "Spanish Piece of Eight",
+    "period": "1500 - 1800s",
+    "country": "Spain",
+    "origin": "Spain",
+    "material": "Silver",
+    "year": "1600",
+    "description": "Large silver coin minted from New World silver.",
+    "image": "spanish_peso.jpg",
+    "significance": "Became international trade standard."
+  },
+  {
+    "name": "Swiss Helvetia Coin",
+    "period": "1842 - Present",
+    "country": "Switzerland",
+    "origin": "Switzerland",
+    "material": "Gold, Silver",
+    "year": "1900",
+    "description": "Swiss coin featuring the personification of Switzerland as Helvetia.",
+    "image": "swiss_helvetia.jpg",
+    "significance": "Symbol of Swiss independence."
+  },
+  {
+    "name": "Italian Lira",
+    "period": "1800 - 2002",
+    "country": "Italy",
+    "origin": "Italy",
+    "material": "Various",
+    "year": "1950",
+    "description": "Historical Italian currency featuring national symbols.",
+    "image": "italian_lira.jpg",
+    "significance": "Symbol of Italian heritage."
+  },
+  {
+    "name": "Dutch Lion Dollar",
+    "period": "1575 - 1700",
+    "country": "Netherlands",
+    "origin": "Dutch Republic",
+    "material": "Silver",
+    "year": "1650",
+    "description": "Silver coin from the Dutch Golden Age featuring the lion.",
+    "image": "dutch_lion.jpg",
+    "significance": "Represents Dutch maritime power."
+  },
+  {
+    "name": "Portuguese Escudo",
+    "period": "1640 - 2002",
+    "country": "Portugal",
+    "origin": "Portugal",
+    "material": "Various",
+    "year": "1800",
+    "description": "Historical Portuguese currency spanning centuries.",
+    "image": "portuguese_escudo.jpg",
+    "significance": "Links to Portuguese Age of Discovery."
+  },
+  {
+    "name": "Swedish Riksdaler",
+    "period": "1534 - 1873",
+    "country": "Sweden",
+    "origin": "Sweden",
+    "material": "Silver",
+    "year": "1700",
+    "description": "Large silver coin of the Swedish kingdom.",
+    "image": "swedish_riksdaler.jpg",
+    "significance": "Symbol of Swedish power in Northern Europe."
+  },
+  {
+    "name": "Polish Zloty",
+    "period": "1300s - Present",
+    "country": "Poland",
+    "origin": "Poland",
+    "material": "Various",
+    "year": "1600",
+    "description": "Historic Polish currency with rich heritage.",
+    "image": "polish_zloty.jpg",
+    "significance": "One of oldest continuous currency names in Europe."
+  }
+]

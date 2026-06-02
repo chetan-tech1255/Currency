@@ -1,0 +1,112 @@
+﻿[
+  {
+    "name": "American Gold Eagle",
+    "period": "1986 - Present",
+    "country": "United States",
+    "origin": "United States",
+    "material": "Gold (22K)",
+    "year": "2000",
+    "description": "Most popular gold bullion coin in the world.",
+    "image": "gold_eagle.jpg",
+    "significance": "Standard for gold investment globally."
+  },
+  {
+    "name": "Canadian Maple Leaf",
+    "period": "1979 - Present",
+    "country": "Canada",
+    "origin": "Canada",
+    "material": "Gold (99.99% pure)",
+    "year": "2000",
+    "description": "Purest investment gold coin available.",
+    "image": "maple_leaf_bullion.jpg",
+    "significance": "Preferred by precious metals investors."
+  },
+  {
+    "name": "South African Krugerrand",
+    "period": "1967 - Present",
+    "country": "South Africa",
+    "origin": "South Africa",
+    "material": "Gold",
+    "year": "1990",
+    "description": "First modern recurring bullion coin.",
+    "image": "krugerrand_bullion.jpg",
+    "significance": "Revolutionized precious metals trading."
+  },
+  {
+    "name": "British Gold Britannia",
+    "period": "1987 - Present",
+    "country": "United Kingdom",
+    "origin": "UK Royal Mint",
+    "material": "Gold",
+    "year": "2000",
+    "description": "UK's official investment bullion coin.",
+    "image": "britannia_gold.jpg",
+    "significance": "Symbol of British monetary tradition."
+  },
+  {
+    "name": "Australian Nugget",
+    "period": "1986 - Present",
+    "country": "Australia",
+    "origin": "Australia",
+    "material": "Gold",
+    "year": "2000",
+    "description": "Features changing nugget designs each year.",
+    "image": "australian_nugget.jpg",
+    "significance": "Celebrates Australian natural wealth."
+  },
+  {
+    "name": "Chinese Gold Panda",
+    "period": "1982 - Present",
+    "country": "China",
+    "origin": "China",
+    "material": "Gold",
+    "year": "2000",
+    "description": "Features giant panda design, highly collected.",
+    "image": "gold_panda.jpg",
+    "significance": "China's official bullion coin."
+  },
+  {
+    "name": "Austrian Philharmonic",
+    "period": "1989 - Present",
+    "country": "Austria",
+    "origin": "Austria",
+    "material": "Gold",
+    "year": "2000",
+    "description": "Based on Austrian national coat of arms.",
+    "image": "philharmonic.jpg",
+    "significance": "Popular European bullion coin."
+  },
+  {
+    "name": "American Silver Eagle",
+    "period": "1986 - Present",
+    "country": "United States",
+    "origin": "United States",
+    "material": "Silver (99.9% pure)",
+    "year": "2000",
+    "description": "Most popular silver bullion coin worldwide.",
+    "image": "silver_eagle.jpg",
+    "significance": "Standard for silver investment."
+  },
+  {
+    "name": "Mexican Silver Libertad",
+    "period": "1982 - Present",
+    "country": "Mexico",
+    "origin": "Mexico",
+    "material": "Silver",
+    "year": "2000",
+    "description": "Features Angel of Independence design.",
+    "image": "libertad_silver.jpg",
+    "significance": "Symbol of Mexican independence."
+  },
+  {
+    "name": "Platinum Palladium Coins",
+    "period": "1990 - Present",
+    "country": "Russia",
+    "origin": "Russia",
+    "material": "Platinum, Palladium",
+    "year": "2000",
+    "description": "Investment coins in rare metals.",
+    "image": "platinum_russian.jpg",
+    "significance": "For advanced precious metals collectors."
+  }
+]

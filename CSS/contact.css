@@ -1,0 +1,139 @@
+@import url('./responsive-global.css');
+/* contact page styling */
+.contact-section {
+    padding: 52px 30px;
+    max-width: 760px;
+}
+
+.contact-section > div {
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+.contact-alert {
+    max-width: 640px;
+    margin: 0 auto 24px;
+    border-radius: 12px;
+    border: none;
+    padding: 14px 16px;
+}
+
+.contact-section h2 {
+    color: #9e1717;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.contact-section p {
+    color: #ddd0d0f7;
+    margin-bottom: 30px;
+}
+
+.contact-section .form-label {
+    color: #c4c1be;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.contact-section .form-control {
+    border: 1px solid rgba(212, 175, 55, 0.45);
+    padding: 12px 14px;
+    border-radius: 12px;
+    font-size: 15px;
+    background: rgba(255, 255, 255, 0.9);
+}
+
+.contact-section .form-control:focus {
+    border-color: #d4af37;
+    box-shadow: 0 0 0 0.2rem rgba(212, 175, 55, 0.25);
+}
+
+.contact-section .btn-primary {
+    background: linear-gradient(135deg, #ffe9a3, #d4af37);
+    border: none;
+    color: #1d1b18;
+    font-weight: 800;
+    padding: 11px 30px;
+    border-radius: 999px;
+    transition: all 0.3s;
+    font-size: larger;
+}
+
+.contact-section .btn-primary:hover {
+    transform: translateY(-1px) scale(1.02);
+}
+
+.contact-history-wrap {
+    max-width: 640px;
+    margin: 34px auto 0;
+}
+
+.contact-history-wrap h3 {
+    margin-bottom: 14px;
+    color: #4b8d24;
+    font-weight: 700;
+}
+
+.history-empty {
+    color: rgba(33, 26, 18, 0.72);
+}
+
+.history-card {
+    border: 1px solid rgba(212, 175, 55, 0.32);
+    background: rgba(255, 255, 255, 0.88);
+    border-radius: 14px;
+    padding: 14px;
+    margin-bottom: 12px;
+}
+
+.history-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.history-status {
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    font-weight: 800;
+    border-radius: 999px;
+    padding: 6px 10px;
+}
+
+.history-date,
+.reply-date {
+    font-size: 12px;
+    color: rgba(34, 25, 16, 0.68);
+    margin: 8px 0;
+}
+
+.history-user-message {
+    padding: 10px 12px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.65);
+    color: #21170e;
+}
+
+.history-admin-reply {
+    margin-top: 10px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    background: rgba(255, 245, 215, 0.78);
+}
+
+.reply-title {
+    margin: 0 0 6px;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-weight: 700;
+    color: #6f5216;
+}
+
+.status-new { background: rgba(255, 193, 7, 0.18); color: #7a5704; }
+.status-read { background: rgba(13, 202, 240, 0.14); color: #0a4f64; }
+.status-replied { background: rgba(25, 135, 84, 0.18); color: #0d4c30; }
+.status-closed { background: rgba(220, 53, 69, 0.15); color: #7b1f2a; }
+

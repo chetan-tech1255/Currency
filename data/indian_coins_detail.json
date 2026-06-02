@@ -1,0 +1,112 @@
+﻿[
+  {
+    "name": "Ashoka Chakra Coin",
+    "period": "250 BC - 232 BC",
+    "country": "India",
+    "origin": "Mauryan Empire",
+    "material": "Silver",
+    "year": "240 BC",
+    "description": "Coins from Emperor Ashoka's era featuring Buddhist symbols.",
+    "image": "ashoka_chakra.jpg",
+    "significance": "Links to India's ancient Buddhist heritage."
+  },
+  {
+    "name": "Gupta Gold Dinar",
+    "period": "320 AD - 550 AD",
+    "country": "India",
+    "origin": "Gupta Empire",
+    "material": "Gold",
+    "year": "400 AD",
+    "description": "Gold coins from the Golden Age of Indian civilization.",
+    "image": "gupta_dinar.jpg",
+    "significance": "Represents India's classical age of prosperity."
+  },
+  {
+    "name": "Mughal Gold Mohur",
+    "period": "1526 - 1857",
+    "country": "India",
+    "origin": "Mughal Empire",
+    "material": "Gold",
+    "year": "1700",
+    "description": "Exquisite gold coins with Mughal imperial inscriptions.",
+    "image": "mughal_mohur.jpg",
+    "significance": "Finest coins of medieval India."
+  },
+  {
+    "name": "Vijayanagara Gold Coin",
+    "period": "1336 - 1646",
+    "country": "India",
+    "origin": "Vijayanagara Empire",
+    "material": "Gold",
+    "year": "1500",
+    "description": "Gold coins from South India's greatest city-state.",
+    "image": "vijayanagara_gold.jpg",
+    "significance": "Symbol of South Indian wealth and power."
+  },
+  {
+    "name": "Maratha Silver Rupee",
+    "period": "1674 - 1818",
+    "country": "India",
+    "origin": "Maratha Confederacy",
+    "material": "Silver",
+    "year": "1750",
+    "description": "Silver rupees minted by various Maratha rulers.",
+    "image": "maratha_rupee.jpg",
+    "significance": "Represents Maratha military and economic power."
+  },
+  {
+    "name": "British Indian Rupee",
+    "period": "1858 - 1947",
+    "country": "India",
+    "origin": "British India",
+    "material": "Silver, Gold",
+    "year": "1900",
+    "description": "Rupees minted during British rule featuring Queen Victoria.",
+    "image": "british_indian_rupee.jpg",
+    "significance": "Transition period of Indian numismatics."
+  },
+  {
+    "name": "Indian Rupee Modern",
+    "period": "1950 - Present",
+    "country": "India",
+    "origin": "India",
+    "material": "Various",
+    "year": "1990",
+    "description": "Modern Indian rupee coins with national symbols.",
+    "image": "indian_rupee_modern.jpg",
+    "significance": "Symbol of independent India's economy."
+  },
+  {
+    "name": "Chola Gold Coin",
+    "period": "850 AD - 1279 AD",
+    "country": "India",
+    "origin": "Chola Empire",
+    "material": "Gold",
+    "year": "1000 AD",
+    "description": "Gold coins from South India's greatest maritime empire.",
+    "image": "chola_gold.jpg",
+    "significance": "Evidence of Chola's international maritime trade."
+  },
+  {
+    "name": "Bengal Terracotta Token",
+    "period": "1700 - 1800",
+    "country": "India",
+    "origin": "Bengal",
+    "material": "Terracotta",
+    "year": "1750",
+    "description": "Trading tokens from colonial Bengal.",
+    "image": "bengal_token.jpg",
+    "significance": "Shows local commerce during transition period."
+  },
+  {
+    "name": "Sri Lanka Coin",
+    "period": "1817 - Present",
+    "country": "Sri Lanka",
+    "origin": "Ceylon/Sri Lanka",
+    "material": "Various",
+    "year": "1950",
+    "description": "Historic Sri Lankan currency and coins.",
+    "image": "sri_lanka_coin.jpg",
+    "significance": "Symbol of Sri Lankan monetary heritage."
+  }
+]
